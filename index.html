@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>آفاق للسفر والسياحة | الرئيسية</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="brand">✈️ آفاق للسفر</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+            <nav aria-label="التنقل الرئيسي">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" class="active">الرئيسية</a></li>
+                    <li><a href="destinations.html">الوجهات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="booking.html" class="nav-cta">احجز الآن</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <span class="hero-badge">عروض موسم 2026</span>
+                <h1>اكتشف العالم بسهولة وأسعار واضحة بدون تعقيد</h1>
+                <p>نجمع لك أفضل الوجهات السياحية، الباقات المتكاملة، وخطط السفر العائلية والفردية في مكان واحد مع حجز
+                    سريع ومباشر.</p>
+                <div class="hero-actions">
+                    <a href="destinations.html" class="btn btn-accent">استكشف الوجهات</a>
+                    <a href="packages.html" class="btn btn-outline" style="color:#fff;border-color:#fff;">تصفح
+                        الباقات</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="container search-bar-wrap">
+            <form class="search-bar" id="quickSearchForm">
+                <div class="field">
+                    <label for="searchDestination">إلى أين تريد السفر؟</label>
+                    <input type="text" id="searchDestination" placeholder="مثال: إسطنبول، دبي، بالي..." />
+                </div>
+                <div class="field">
+                    <label for="searchCategory">نوع الرحلة</label>
+                    <select id="searchCategory">
+                        <option value="all">الكل</option>
+                        <option value="family">عائلية</option>
+                        <option value="adventure">مغامرات</option>
+                        <option value="relax">استجمام</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="searchDate">تاريخ السفر المقترح</label>
+                    <input type="date" id="searchDate" />
+                </div>
+                <button type="submit" class="btn btn-primary">بحث عن رحلة</button>
+            </form>
+        </div>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <h2>أبرز الوجهات المختارة</h2>
+                        <p>مجموعة من أكثر المدن طلباً مسافرينا Scanner هذا الموسم مع تفاصيل واضحة للمدة والسعر.</p>
+                    </div>
+                    <a href="destinations.html" class="btn btn-outline">عرض كل الوجهات</a>
+                </div>
+
+                <div class="grid-3">
+                    <article class="card">
+                        <img class="card-img" src="images/istanbul.jpg" alt="إسطنبول" />
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span class="badge">عائلية</span>
+                                <span>5 أيام / 4 ليالٍ</span>
+                            </div>
+                            <h3>إسطنبول، تركيا</h3>
+                            <p>رحلة متوازنة بين المعالم التاريخية، البازارات، ورحلات البوسفور.</p>
+                            <div class="card-footer">
+                                <span class="price">$490</span>
+                                <a href="booking.html?trip=istanbul" class="btn btn-primary"
+                                    style="margin-right:auto;">احجز الرحلة</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img class="card-img" src="images/dubai.jpg" alt="دبي" />
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span class="badge">عائلية</span>
+                                <span>4 أيام / 3 ليالٍ</span>
+                            </div>
+                            <h3>دبي، الإمارات</h3>
+                            <p>تسوق عالمي، سفاري صحراوية، وفنادق حديثة مناسبة للعائلات.</p>
+                            <div class="card-footer">
+                                <span class="price">$650</span>
+                                <a href="booking.html?trip=dubai" class="btn btn-primary"
+                                    style="margin-right:auto;">احجز الرحلة</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img class="card-img" src="images/bali.jpg" alt="بالي" />
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span class="badge">استجمام</span>
+                                <span>7 أيام / 6 ليالٍ</span>
+                            </div>
+                            <h3>بالي، إندونيسيا</h3>
+                            <p>طبيعة استوائية، مدرجات أرز خضراء، ومنتجعات هادئة للاسترخاء.</p>
+                            <div class="card-footer">
+                                <span class="price">$890</span>
+                                <a href="booking.html?trip=bali" class="btn btn-primary" style="margin-right:auto;">احجز
+                                    الرحلة</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top:0;">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <h2>لماذا تختار آفاق للسفر؟</h2>
+                        <p>تجربة تخطيط واضحة من لحظة اختيار الوجهة وحتى العودة.</p>
+                    </div>
+                </div>
+                <div class="grid-4">
+                    <div class="feature-box">
+                        <h3>أسعار شفافة</h3>
+                        <p>توضيح الفارق بين الباقات والخدمات الإضافية قبل تأكيد الطلب.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h3>دعم متواصل</h3>
+                        <p>فريق متابعة لمساعدتك في تعديل المواعيد والاستفسارات.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h3>خيارات متنوعة</h3>
+                        <p>برامج تناسب المسافر الفردي، الأزواج، والعائلات الكبيرة.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h3>حجز سريع</h3>
+                        <p>نموذج حجز مباشر مع حاسبة فورية للتكلفة التقديرية.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>آفاق للسفر والسياحة</h4>
+                    <p>منصة تعريفية وحجز مبدئي للرحلات والباقات السياحية بتصميم متجاوب.</p>
+                </div>
+                <div>
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="destinations.html">الوجهات</a></li>
+                        <li><a href="packages.html">الباقات</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>التواصل</h4>
+                    <ul>
+                        <li>info@afaqtravel.example</li>
+                        <li>+970 59 000 0000</li>
+                        <li>السبت - الخميس (9ص - 6م)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                © 2026 آفاق للسفر والسياحة. جميع الحقوق محفوظة.
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

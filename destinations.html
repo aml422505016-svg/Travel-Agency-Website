@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>آفاق للسفر والسياحة | الوجهات</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="brand">✈️ آفاق للسفر</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+            <nav aria-label="التنقل الرئيسي">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="destinations.html" class="active">الوجهات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="booking.html" class="nav-cta">احجز الآن</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <h1>الوجهات السياحية</h1>
+                <p>صفّ الوجهات حسب نوع الرحلة أو الميزانية التقديرية للفرد.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="filter-bar">
+                    <div class="filter-tabs">
+                        <button class="filter-btn active" data-category="all">الكل</button>
+                        <button class="filter-btn" data-category="family">عائلية</button>
+                        <button class="filter-btn" data-category="adventure">مغامرات</button>
+                        <button class="filter-btn" data-category="relax">استجمام</button>
+                    </div>
+                    <div class="field" style="min-width:220px;">
+                        <label for="budgetFilter">الميزانية القصوى</label>
+                        <select id="budgetFilter">
+                            <option value="all">كل الأسعار</option>
+                            <option value="500">حتى $500</option>
+                            <option value="700">حتى $700</option>
+                            <option value="1000">حتى $1000</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grid-3">
+                    <article class="card destination-card" data-category="family" data-price="490"
+                        data-name="إسطنبول تركيا">
+                        <img class="card-img" src="images/istanbul.jpg" alt="إسطنبول" />
+                        <div class="card-body">
+                            <div class="card-meta"><span class="badge">عائلية</span><span>5 أيام</span></div>
+                            <h3>إسطنبول، تركيا</h3>
+                            <p>رحلة متكاملة تشمل الجولات التاريخية والأسواق الشعبية.</p>
+                            <div class="card-footer">
+                                <span class="price">$490</span>
+                                <a href="booking.html?trip=istanbul" class="btn btn-primary"
+                                    style="margin-right:auto;">احجز</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card destination-card" data-category="family" data-price="650"
+                        data-name="دبي الإمارات">
+                        <img class="card-img" src="images/dubai.jpg" alt="دبي" />
+                        <div class="card-body">
+                            <div class="card-meta"><span class="badge">عائلية</span><span>4 أيام</span></div>
+                            <h3>دبي، الإمارات</h3>
+                            <p>إقامة فندقية، مدينة ملاهٍ، وتجربة صحراوية مميزة.</p>
+                            <div class="card-footer">
+                                <span class="price">$650</span>
+                                <a href="booking.html?trip=dubai" class="btn btn-primary"
+                                    style="margin-right:auto;">احجز</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card destination-card" data-category="relax" data-price="890"
+                        data-name="بالي إندونيسيا">
+                        <img class="card-img" src="images/bali.jpg" alt="بالي" />
+                        <div class="card-body">
+                            <div class="card-meta"><span class="badge">استجمام</span><span>7 أيام</span></div>
+                            <h3>بالي، إندونيسيا</h3>
+                            <p>شواطئ هادئة، جلسات استرخاء، وطبيعة استوائية خلابة.</p>
+                            <div class="card-footer">
+                                <span class="price">$890</span>
+                                <a href="booking.html?trip=bali" class="btn btn-primary"
+                                    style="margin-right:auto;">احجز</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card destination-card" data-category="adventure" data-price="540"
+                        data-name="كابادوكيا تركيا">
+                        <img class="card-img" src="images/cappadocia.jpg" alt="كابادوكيا" />
+                        <div class="card-body">
+                            <div class="card-meta"><span class="badge">مغامرات</span><span>4 أيام</span></div>
+                            <h3>كابادوكيا، تركيا</h3>
+                            <p>مناطيد الصباح، وديان صخرية، وتجربة تصوير فريدة.</p>
+                            <div class="card-footer">
+                                <span class="price">$540</span>
+                                <a href="booking.html?trip=cappadocia" class="btn btn-primary"
+                                    style="margin-right:auto;">احجز</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card destination-card" data-category="relax" data-price="390"
+                        data-name="شرم الشيخ مصر">
+                        <img class="card-img" src="images/sharm.jpg" alt="شرم الشيخ" />
+                        <div class="card-body">
+                            <div class="card-meta"><span class="badge">استجمام</span><span>4 أيام</span></div>
+                            <h3>شرم الشيخ، مصر</h3>
+                            <p>منتجعات بحرية، غطس وشعاب مرجانية، وأجواء دافئة.</p>
+                            <div class="card-footer">
+                                <span class="price">$390</span>
+                                <a href="booking.html?trip=sharm" class="btn btn-primary"
+                                    style="margin-right:auto;">احجز</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card destination-card" data-category="adventure" data-price="760"
+                        data-name="كوالالمبور ماليزيا">
+                        <img class="card-img" src="images/malaysia.jpg" alt="كوالالمبور" />
+                        <div class="card-body">
+                            <div class="card-meta"><span class="badge">مغامرات</span><span>6 أيام</span></div>
+                            <h3>كوالالمبور، ماليزيا</h3>
+                            <p>مرتفعات جينتنغ، غابات مطيرة، ومعالم حضرية نابضة.</p>
+                            <div class="card-footer">
+                                <span class="price">$760</span>
+                                <a href="booking.html?trip=malaysia" class="btn btn-primary"
+                                    style="margin-right:auto;">احجز</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-bottom">
+            © 2026 آفاق للسفر والسياحة — جميع الحقوق محفوظة.
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

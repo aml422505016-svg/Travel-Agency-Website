@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>آفاق للسفر والسياحة | احجز الآن</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="brand">✈️ آفاق للسفر</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+            <nav aria-label="التنقل الرئيسي">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="destinations.html">الوجهات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="booking.html" class="nav-cta active">احجز الآن</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <h1>تأكيد طلب الحجز</h1>
+                <p>أدخل بياناتك واختر الوجهة والباقة لحساب التكلفة التقريبية وحفظ طلبك محلياً.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container booking-layout">
+                <div class="panel">
+                    <h2 style="margin-bottom:18px;">بيانات المسافر والرحلة</h2>
+                    <form id="bookingForm" novalidate>
+                        <div class="form-grid">
+                            <div class="field">
+                                <label for="fullName">الاسم الكامل *</label>
+                                <input type="text" id="fullName" placeholder="مثال: أحمد محمود" required />
+                            </div>
+                            <div class="field">
+                                <label for="email">البريد الإلكتروني *</label>
+                                <input type="email" id="email" placeholder="name@example.com" required />
+                            </div>
+                            <div class="field">
+                                <label for="phone">رقم الجوال *</label>
+                                <input type="tel" id="phone" placeholder="+970 59 000 0000" required />
+                            </div>
+                            <div class="field">
+                                <label for="travelers">عدد المسافرين *</label>
+                                <input type="number" id="travelers" min="1" max="15" value="1" required />
+                            </div>
+                            <div class="field">
+                                <label for="tripSelect">الوجهة المختارة</label>
+                                <select id="tripSelect">
+                                    <option value="istanbul">إسطنبول، تركيا ($490)</option>
+                                    <option value="dubai">دبي، الإمارات ($650)</option>
+                                    <option value="bali">بالي، إندونيسيا ($890)</option>
+                                    <option value="cappadocia">كابادوكيا، تركيا ($540)</option>
+                                    <option value="sharm">شرم الشيخ، مصر ($390)</option>
+                                    <option value="malaysia">كوالالمبور، ماليزيا ($760)</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label for="packageSelect">الباقة</label>
+                                <select id="packageSelect">
+                                    <option value="economy">الاقتصادية (+$0)</option>
+                                    <option value="family">العائلية (+$180)</option>
+                                    <option value="luxury">الفاخرة (+$420)</option>
+                                </select>
+                            </div>
+                            <div class="field full-col">
+                                <label for="departureDate">تاريخ المغادرة *</label>
+                                <input type="date" id="departureDate" required />
+                            </div>
+                            <div class="field full-col">
+                                <label for="notes">ملاحظات إضافية (اختياري)</label>
+                                <textarea id="notes"
+                                    placeholder="مثال: غرفة متصلة للعائلة أو طلب استقبال خاص..."></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="margin-top:18px;width:100%;">إرسال طلب
+                            الحجز</button>
+                        <div class="alert-error" id="bookingError"></div>
+                        <div class="alert-success" id="bookingSuccess"></div>
+                    </form>
+                </div>
+
+                <aside class="panel">
+                    <h2 style="margin-bottom:14px;">ملخص التكلفة التقريبية</h2>
+                    <div class="summary-row"><span>الوجهة</span><strong id="summaryTrip">إسطنبول، تركيا</strong></div>
+                    <div class="summary-row"><span>الباقة</span><strong id="summaryPackage">الاقتصادية</strong></div>
+                    <div class="summary-row"><span>عدد المسافرين</span><strong id="summaryTravelers">1</strong></div>
+                    <div class="summary-row"><span>سعر الفرد</span><strong id="summaryUnitPrice">$490</strong></div>
+                    <div class="summary-total"><span>الإجمالي التقديري</span><span id="summaryTotal">$490</span></div>
+                    <p style="margin-top:14px;font-size:0.88rem;color:var(--muted);">
+                        ملاحظة: يتم حفظ الطلبات محلياً في المتصفح (localStorage) ضمن نطاق الواجهة الأمامية ولا يتطلب
+                        دفعاً إلكترونياً فعلياً[cite: 74, 75].
+                    </p>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-bottom">
+            © 2026 آفاق للسفر والسياحة — جميع الحقوق محفوظة.
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

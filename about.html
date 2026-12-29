@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>آفاق للسفر والسياحة | من نحن</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="brand">✈️ آفاق للسفر</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+            <nav aria-label="التنقل الرئيسي">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="destinations.html">الوجهات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="booking.html" class="nav-cta">احجز الآن</a></li>
+                    <li><a href="about.html" class="active">من نحن</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <h1>من نحن</h1>
+                <p>تعرف على رؤية آفاق للسفر والسياحة والأسئلة الشائعة.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container booking-layout">
+                <div>
+                    <h2 style="margin-bottom:14px;">رؤيتنا</h2>
+                    <p style="color:var(--muted);margin-bottom:24px;">
+                        نسعى لتقديم تجربة تخطيط سفر واضحة وموثوقة تجمع بين جودة التنسيق وسهولة المقارنة بين الوجهات
+                        والباقات.
+                    </p>
+
+                    <h2 style="margin-bottom:14px;">الأسئلة الشائعة</h2>
+                    <details class="faq-item" open>
+                        <summary>هل الأسعار المعروضة شاملة للضرائب؟</summary>
+                        <p>الأسعار المعروضة تقديرية لأغراض العرض والحجز المبدئي وتختلف حسب الموسم وعدد المسافرين.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>هل يمكن تعديل عدد المسافرين بعد إرسال الطلب؟</summary>
+                        <p>نعم، يمكن التواصل مع فريق الدعم لتحديث تفاصيل الرحلة قبل إصدار التذاكر.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>هل تتوفر برامج مخصصة للشركات أو المجموعات؟</summary>
+                        <p>نعم، يمكنك إرسال تفاصيل المجموعة عبر نموذج التواصل وسنقترح برنامجاً مناسباً.</p>
+                    </details>
+                </div>
+
+                <div class="panel">
+                    <h2 style="margin-bottom:14px;">تواصل معنا</h2>
+                    <form id="contactForm">
+                        <div class="field" style="margin-bottom:14px;">
+                            <label for="contactName">الاسم</label>
+                            <input type="text" id="contactName" required />
+                        </div>
+                        <div class="field" style="margin-bottom:14px;">
+                            <label for="contactEmail">البريد الإلكتروني</label>
+                            <input type="email" id="contactEmail" required />
+                        </div>
+                        <div class="field" style="margin-bottom:14px;">
+                            <label for="contactMessage">رسالتك</label>
+                            <textarea id="contactMessage" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width:100%;">إرسال الرسالة</button>
+                        <div class="alert-success" id="contactSuccess"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-bottom">
+            © 2026 آفاق للسفر والسياحة — جميع الحقوق محفوظة.
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
